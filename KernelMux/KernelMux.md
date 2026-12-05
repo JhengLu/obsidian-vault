@@ -52,14 +52,17 @@ views:
 
 ```
 Problems/
-  问题A/
-    问题A.md          problem，与文件夹同名
-    方案2.md          solution，没有引出新问题时就是一篇笔记
-    方案1/            引出了新问题的 solution 升级成文件夹
-      方案1.md
-      子问题X/
-        子问题X.md
+  P - 问题A/
+    P - 问题A.md            problem，与文件夹同名
+    Solutions/
+      S - 方案2.md          solution，没有引出新问题时就是一篇笔记
+      S - 方案1/            引出了新问题的 solution 升级成文件夹
+        S - 方案1.md
+        P - 子问题X/
+          P - 子问题X.md
 ```
+
+前缀：`P - ` 是 problem，`S - ` 是 solution。文件夹和里面的同名笔记要带一样的前缀。
 
 ## 状态取值
 

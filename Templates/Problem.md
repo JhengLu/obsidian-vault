@@ -4,7 +4,7 @@ status: open
 parent:
 created: {{date}}
 ---
-<!-- 放在与本笔记同名的文件夹里：.../问题A/问题A.md，它的 solution 都放进这个文件夹 -->
+<!-- 笔记名以 "P - " 开头，放在同名文件夹里：.../P - 问题A/P - 问题A.md，solution 放进其中的 Solutions 文件夹 -->
 <!-- parent 可选：填上一层笔记的链接 "[[笔记名]]"，关系图谱里才有连线 -->
 ## 问题
 
