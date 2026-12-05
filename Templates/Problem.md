@@ -1,11 +1,32 @@
+<%*
+// 自动加 "P - " 前缀；新建的未命名笔记会先问名字
+let title = tp.file.title;
+if (/^(未命名|Untitled)/.test(title)) {
+  title = (await tp.system.prompt("问题名（不用写 P - ）")) || title;
+}
+title = title.replace(/[\\/:]/g, "-").trim();
+if (!title.startsWith("P - ")) title = "P - " + title;
+
+// 在 "S - xxx/" 里新建时，parent 自动指向那个方案
+const here = tp.file.folder(true);
+const hereName = tp.file.folder();
+const parent = hereName.startsWith("S - ") ? `"[[${hereName}]]"` : "";
+
+// 放进同名文件夹，并建好 Solutions 子文件夹
+if (hereName !== title) {
+  const dir = (here ? here + "/" : "") + title;
+  await tp.file.move(`${dir}/${title}`);
+  if (!app.vault.getAbstractFileByPath(`${dir}/Solutions`)) await app.vault.createFolder(`${dir}/Solutions`);
+} else if (title !== tp.file.title) {
+  await tp.file.rename(title);
+}
+-%>
 ---
 type: problem
 status: open
-parent:
-created: {{date}}
+parent: <% parent %>
+created: <% tp.date.now("YYYY-MM-DD") %>
 ---
-<!-- 笔记名以 "P - " 开头，放在同名文件夹里：.../P - 问题A/P - 问题A.md，solution 放进其中的 Solutions 文件夹 -->
-<!-- parent 可选：填上一层笔记的链接 "[[笔记名]]"，关系图谱里才有连线 -->
 ## 问题
 
 
@@ -33,5 +54,5 @@ views:
 ```
 
 ## 进展记录
-- {{date}} 
+- <% tp.date.now("YYYY-MM-DD") %> 
 

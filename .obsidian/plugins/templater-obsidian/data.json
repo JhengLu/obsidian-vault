@@ -1,0 +1,20 @@
+{
+  "data_version": 2,
+  "templates_folder": "Templates",
+  "trigger_on_file_creation_mode": "regex",
+  "only_trigger_for_matching_files": true,
+  "file_templates": [
+    {
+      "regex": "/Solutions/[^/]+\\.md$",
+      "template": "Templates/Solution.md"
+    },
+    {
+      "regex": "(^|/)Problems/[^/]+\\.md$",
+      "template": "Templates/Problem.md"
+    },
+    {
+      "regex": "/S - [^/]+/[^/]+\\.md$",
+      "template": "Templates/Problem.md"
+    }
+  ]
+}

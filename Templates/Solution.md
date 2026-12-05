@@ -1,11 +1,26 @@
+<%*
+// 自动加 "S - " 前缀；新建的未命名笔记会先问名字
+let title = tp.file.title;
+if (/^(未命名|Untitled)/.test(title)) {
+  title = (await tp.system.prompt("方案名（不用写 S - ）")) || title;
+}
+title = title.replace(/[\\/:]/g, "-").trim();
+if (!title.startsWith("S - ")) title = "S - " + title;
+if (title !== tp.file.title) await tp.file.rename(title);
+
+// 放在 "P - xxx/Solutions/" 里时，parent 自动指向那个问题
+const parts = tp.file.folder(true).split("/");
+let parent = "";
+if (parts.length >= 2 && parts[parts.length - 1] === "Solutions" && parts[parts.length - 2].startsWith("P - ")) {
+  parent = `"[[${parts[parts.length - 2]}]]"`;
+}
+-%>
 ---
 type: solution
 status: raw
-parent:
-created: {{date}}
+parent: <% parent %>
+created: <% tp.date.now("YYYY-MM-DD") %>
 ---
-<!-- 笔记名以 "S - " 开头，放在所属问题的 Solutions 文件夹里。引出新问题时，建一个与本笔记同名的文件夹，把本笔记和新问题都放进去 -->
-<!-- parent 可选：填所属问题的链接 "[[问题笔记名]]"，关系图谱里才有连线 -->
 ## 方案
 
 
@@ -21,7 +36,7 @@ created: {{date}}
 
 
 ## 引出的新问题
-<!-- 本笔记有同名文件夹时，文件夹里的内容会自动列在这里 -->
+<!-- 引出新问题时：建一个与本笔记同名的文件夹，把本笔记拖进去，再在里面新建问题 -->
 ```base
 filters:
   and:
