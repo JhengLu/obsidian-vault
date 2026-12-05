@@ -12,8 +12,11 @@ const here = tp.file.folder(true);
 const hereName = tp.file.folder();
 const parent = hereName.startsWith("S - ") ? `"[[${hereName}]]"` : "";
 
-// 放进同名文件夹，并建好 Solutions 子文件夹
-if (hereName !== title) {
+// 方案文件夹里的子问题：只是一篇笔记，不另建文件夹
+// 其他位置（顶层问题）：放进同名文件夹，并建好 Solutions 子文件夹
+if (hereName.startsWith("S - ")) {
+  if (title !== tp.file.title) await tp.file.rename(title);
+} else if (hereName !== title) {
   const dir = (here ? here + "/" : "") + title;
   await tp.file.move(`${dir}/${title}`);
   if (!app.vault.getAbstractFileByPath(`${dir}/Solutions`)) await app.vault.createFolder(`${dir}/Solutions`);
