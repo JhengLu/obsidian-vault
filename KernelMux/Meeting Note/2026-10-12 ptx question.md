@@ -29,4 +29,4 @@ triton和cuda编译结束了之后，是怎么执行的，
 
 能不能在GPU层面首先提供的api call告诉他完整的SM数量，然后切割simulate来实现是linear下降；
 
-同时，能不能通过读取ptx来知道可以归类到哪一个类型的kernel
+同时，能不能通过读取[[ptx]]来知道可以归类到哪一个类型的kernel

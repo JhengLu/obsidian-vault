@@ -7,7 +7,7 @@ tags: [meeting]
 
 need to understand what I am giving up, in terms of the unlock the serealizaition of the lock;
 
-thread model; what types of contention are you worrying about and not worrying about; super critical
+threat model; what types of contention are you worrying about and not worrying about; super critical
 
 simple solution: put them on different streams
 

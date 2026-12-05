@@ -11,8 +11,8 @@
 - [[2026-10-01 how to make a slides]]（Notion 标题：Oct 1 + how to make a slides）
 - [[2026-10-07]]（Notion 标题：Oct 7）
 - [[2026-10-08]]（Notion 标题：Oct 8）
-- [[2026-10-12]]（Notion 标题：Oct 12）
-- [[2026-10-13]]（Notion 标题：Oct 13）
+- [[2026-10-12 ptx question]]（Notion 标题：Oct 12）
+- [[2026-10-13 threat model design]]（Notion 标题：Oct 13）
 - [[2026-10-15]]（Notion 标题：Oct 15）
 - [[2026-10-19]]（Notion 标题：Oct 19）
 - [[2026-10-21]]（Notion 标题：Oct 21;）
