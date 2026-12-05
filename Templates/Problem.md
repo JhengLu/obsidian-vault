@@ -23,6 +23,9 @@ if (hereName.startsWith("S - ")) {
 } else if (title !== tp.file.title) {
   await tp.file.rename(title);
 }
+
+// 新建后刷新项目入口页里的结构树
+await tp.file.include("[[Refresh index]]");
 -%>
 ---
 type: problem

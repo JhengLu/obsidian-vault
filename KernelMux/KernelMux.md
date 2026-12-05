@@ -6,6 +6,21 @@ type: project
 - 会议记录：[[Meeting note 索引]]
 - Linear：[打开 workspace](linear://jiahenglu)
 
+## 结构
+
+新建问题或方案时自动刷新；移动、改名、删除之后，在项目内任意笔记上按 `Option + E` 运行 Refresh index 手动刷新。
+
+<!-- tree:start -->
+- [[P - MPS 并发 fault 会牵连邻居]] · open
+  - [[S - Dummy page]] · raw
+  - [[S - djeiw]] · raw
+  - [[S - 乐观运行加隔离重跑]] · tested
+  - [[S - 分层隔离调度]] · raw
+    - [[P - MPS 与 MIG 切换开销]] · open
+  - [[S - 未命名]] · raw
+  - [[S - 静态 SM 分区]] · to-test
+<!-- tree:end -->
+
 ## Problems 和 Solutions
 
 层级由 `KernelMux/Problems` 下的文件夹嵌套决定，下表按所在文件夹分组。

@@ -14,6 +14,9 @@ let parent = "";
 if (parts.length >= 2 && parts[parts.length - 1] === "Solutions" && parts[parts.length - 2].startsWith("P - ")) {
   parent = `"[[${parts[parts.length - 2]}]]"`;
 }
+
+// 新建后刷新项目入口页里的结构树
+await tp.file.include("[[Refresh index]]");
 -%>
 ---
 type: solution
