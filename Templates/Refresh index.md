@@ -52,8 +52,8 @@ try {
           return text.slice(0, a + START.length) + "\n" + tree + "\n" + text.slice(b);
         });
       };
-      // 在入口页自身上运行时，等 Templater 写完再改，避免互相覆盖
-      if (file === index) setTimeout(write, 800); else await write();
+      // 稍等一下再写：让新笔记的内容和 status 先落盘，也避免在入口页自身上运行时互相覆盖
+      setTimeout(() => write().catch(e => new Notice("结构树刷新失败：" + e.message)), 1500);
     }
   }
 } catch (e) {
