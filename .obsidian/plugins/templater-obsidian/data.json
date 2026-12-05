@@ -22,6 +22,10 @@
     {
       "regex": "/S - [^/]+/[^/]+\\.md$",
       "template": "Templates/Problem.md"
+    },
+    {
+      "regex": "/P - [^/]+/[^/]+\\.md$",
+      "template": "Templates/Problem.md"
     }
   ],
   "syntax_highlighting": true,
