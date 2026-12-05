@@ -1,5 +1,5 @@
 <%*
-let title = tp.file.title;
+let title = tp.config.target_file.basename;
 const fresh = /^(未命名|Untitled)/.test(title);
 const folder = tp.config.target_file.parent;
 let asProblem = false;
@@ -42,7 +42,7 @@ if (asProblem) {
   if (fresh) title = (await tp.system.prompt("方案名（不用写 S - ）")) || title;
   title = title.replace(/[\\/:]/g, "-").trim();
   if (!title.startsWith("S - ")) title = "S - " + title;
-  if (title !== tp.file.title) await tp.file.rename(title);
+  if (title !== tp.config.target_file.basename) await tp.file.rename(title);
 
   // 放在 "P - xxx/Solutions/" 里时，parent 自动指向那个问题
   const parts = tp.file.folder(true).split("/");

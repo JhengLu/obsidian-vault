@@ -14,11 +14,12 @@ type: project
 - [[P - MPS 并发 fault 会牵连邻居]] · open
   - [S - 乐观运行加隔离重跑](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FSolutions%2FS%20-%20%E4%B9%90%E8%A7%82%E8%BF%90%E8%A1%8C%E5%8A%A0%E9%9A%94%E7%A6%BB%E9%87%8D%E8%B7%91) · tested
   - [S - 分层隔离调度](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FSolutions%2FS%20-%20%E5%88%86%E5%B1%82%E9%9A%94%E7%A6%BB%E8%B0%83%E5%BA%A6%2FS%20-%20%E5%88%86%E5%B1%82%E9%9A%94%E7%A6%BB%E8%B0%83%E5%BA%A6) · raw
-    - [P - MPS 与 MIG 切换开销](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FSolutions%2FS%20-%20%E5%88%86%E5%B1%82%E9%9A%94%E7%A6%BB%E8%B0%83%E5%BA%A6%2FP%20-%20MPS%20%E4%B8%8E%20MIG%20%E5%88%87%E6%8D%A2%E5%BC%80%E9%94%80) · open
+    - [P - MPS 与 MIG 切换开销](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FSolutions%2FS%20-%20%E5%88%86%E5%B1%82%E9%9A%94%E7%A6%BB%E8%B0%83%E5%BA%A6%2FP%20-%20MPS%20%E4%B8%8E%20MIG%20%E5%88%87%E6%8D%A2%E5%BC%80%E9%94%80%2FP%20-%20MPS%20%E4%B8%8E%20MIG%20%E5%88%87%E6%8D%A2%E5%BC%80%E9%94%80) · open
   - [S - 静态 SM 分区](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FSolutions%2FS%20-%20%E9%9D%99%E6%80%81%20SM%20%E5%88%86%E5%8C%BA) · to-test
 - [[P - Time check时间长不好share]] · open
-  - [S - test](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20Time%20check%E6%97%B6%E9%97%B4%E9%95%BF%E4%B8%8D%E5%A5%BDshare%2FSolutions%2FS%20-%20test) · raw
-  - [S - 未命名](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20Time%20check%E6%97%B6%E9%97%B4%E9%95%BF%E4%B8%8D%E5%A5%BDshare%2FSolutions%2FS%20-%20%E6%9C%AA%E5%91%BD%E5%90%8D)
+  - [S - test](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20Time%20check%E6%97%B6%E9%97%B4%E9%95%BF%E4%B8%8D%E5%A5%BDshare%2FSolutions%2FS%20-%20test%2FS%20-%20test) · raw
+    - [P - test](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20Time%20check%E6%97%B6%E9%97%B4%E9%95%BF%E4%B8%8D%E5%A5%BDshare%2FSolutions%2FS%20-%20test%2FP%20-%20test%2FP%20-%20test) · open
+  - [S - 未命名](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20Time%20check%E6%97%B6%E9%97%B4%E9%95%BF%E4%B8%8D%E5%A5%BDshare%2FSolutions%2FS%20-%20%E6%9C%AA%E5%91%BD%E5%90%8D%2FS%20-%20%E6%9C%AA%E5%91%BD%E5%90%8D) · raw
 <!-- tree:end -->
 
 ## Problems 和 Solutions
@@ -73,12 +74,14 @@ Problems/
       S - 方案2.md          solution，没有引出新问题时就是一篇笔记
       S - 方案1/            引出了新问题的 solution 升级成文件夹
         S - 方案1.md
-        P - 子问题X.md      子问题直接是一篇笔记，不另建文件夹
+        P - 子问题X/        子问题和顶层问题一样，也是文件夹
+          P - 子问题X.md
+          Solutions/
 ```
 
-在某个 `Solutions` 文件夹里新建笔记时会先问类型：选「方案」就建在这里；选「子问题」再选它属于哪个方案，那个方案会自动升级成同名文件夹，子问题放进去，`parent` 和上面的结构树都自动更新。
+问题一律是「同名文件夹 + 同名笔记 + `Solutions`」，因为问题一般都会有方案；方案默认只是一篇笔记，引出新问题时才升级成文件夹。
 
-子问题需要自己的方案时，再把它升级成同名文件夹，并在里面建 `Solutions`。
+在某个 `Solutions` 文件夹里新建笔记时会先问类型：选「方案」就建在这里；选「子问题」再选它属于哪个方案，那个方案会自动升级成同名文件夹，子问题建在里面，`parent` 和上面的结构树都自动更新。
 
 前缀：`P - ` 是 problem，`S - ` 是 solution。文件夹和里面的同名笔记要带一样的前缀。
 

@@ -4,10 +4,10 @@ const hereName = tp.file.folder();
 
 // 先手动建了 "P - xxx" 文件夹、再在里面新建笔记：这篇就是该问题的同名笔记，不用再问名字
 const ownNote = hereName.startsWith("P - ") &&
-  (tp.file.title === hereName || !app.vault.getAbstractFileByPath(`${here}/${hereName}.md`));
+  (tp.config.target_file.basename === hereName || !app.vault.getAbstractFileByPath(`${here}/${hereName}.md`));
 
 // 自动加 "P - " 前缀；新建的未命名笔记会先问名字
-let title = tp.file.title;
+let title = tp.config.target_file.basename;
 if (ownNote) {
   title = hereName;
 } else {
@@ -18,18 +18,17 @@ if (ownNote) {
   if (!title.startsWith("P - ")) title = "P - " + title;
 }
 
-// 在 "S - xxx/" 里新建时，parent 自动指向那个方案
-const parent = hereName.startsWith("S - ") ? `"[[${hereName}]]"` : "";
+// parent：在 "S - xxx/" 里新建，或所在的同名文件夹位于 "S - xxx/" 里时，自动指向那个方案
+const upName = here.split("/").slice(-2, -1)[0] || "";
+const parent = hereName.startsWith("S - ") ? `"[[${hereName}]]"`
+  : (ownNote && upName.startsWith("S - ")) ? `"[[${upName}]]"` : "";
 
-if (hereName.startsWith("S - ") || (hereName.startsWith("P - ") && !ownNote)) {
-  // 方案文件夹里的子问题：只是一篇笔记，不另建文件夹
-  if (title !== tp.file.title) await tp.file.rename(title);
-} else if (ownNote) {
-  // 已经在同名文件夹里：改成同名笔记，补上 Solutions 子文件夹
-  if (title !== tp.file.title) await tp.file.rename(title);
+// 问题一律是「同名文件夹 + 同名笔记 + Solutions 子文件夹」，子问题也一样
+if (ownNote) {
+  // 已经在同名文件夹里：改成同名笔记，补上 Solutions
+  if (title !== tp.config.target_file.basename) await tp.file.rename(title);
   if (!app.vault.getAbstractFileByPath(`${here}/Solutions`)) await app.vault.createFolder(`${here}/Solutions`);
 } else {
-  // 顶层问题：放进同名文件夹，并建好 Solutions 子文件夹
   const dir = (here ? here + "/" : "") + title;
   await tp.file.move(`${dir}/${title}`);
   if (!app.vault.getAbstractFileByPath(`${dir}/Solutions`)) await app.vault.createFolder(`${dir}/Solutions`);
