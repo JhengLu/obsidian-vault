@@ -16,8 +16,9 @@ try {
     if (index && root) {
       const isMd = c => c.extension === "md";
       const status = f => {
-        const s = app.metadataCache.getFileCache(f)?.frontmatter?.status;
-        return s ? ` · ${s}` : "";
+        const fm = app.metadataCache.getFileCache(f)?.frontmatter;
+        // upper bound 分析有结论时，直接显示上界数字
+        return (fm?.status ? ` · ${fm.status}` : "") + (fm?.gain ? ` · ${fm.gain}` : "");
       };
       // 入口页的结构树全部用 obsidian:// 链接：能点开，但不产生图谱连线。
       // 图谱连线只走：项目入口页 → Problems 入口笔记 → 顶层问题 → (parent) 方案 → 子问题

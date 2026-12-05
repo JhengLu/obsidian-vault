@@ -44,6 +44,7 @@ views:
       - file.name
       - note.type
       - note.status
+      - note.gain
       - file.mtime
   - type: table
     name: 未解决的问题
@@ -73,6 +74,7 @@ views:
 Problems/
   P - 问题A/
     P - 问题A.md            problem，与文件夹同名
+    U - 问题A.md            upper bound 分析：假设问题解决了，最多能带来多少优化
     Solutions/
       S - 方案2.md          solution，没有引出新问题时就是一篇笔记
       S - 方案1/            引出了新问题的 solution 升级成文件夹
@@ -86,9 +88,12 @@ Problems/
 
 在某个 `Solutions` 文件夹里新建笔记时会先问类型：选「方案」就建在这里；选「子问题」再选它属于哪个方案，那个方案会自动升级成同名文件夹，子问题建在里面，`parent` 和上面的结构树都自动更新。
 
-前缀：`P - ` 是 problem，`S - ` 是 solution。文件夹和里面的同名笔记要带一样的前缀。
+在 `P - xxx` 文件夹里（不是 `Solutions` 里）新建笔记，就是这个问题的 upper bound 分析，自动加 `U - ` 前缀，`parent` 指向该问题。一个问题可以有多篇。
+
+前缀：`P - ` 是 problem，`S - ` 是 solution，`U - ` 是 upper bound 分析。文件夹和里面的同名笔记要带一样的前缀。
 
 ## 状态取值
 
 - Problem `status`：`open`（未解决）/ `solved`（已解决）/ `dropped`（不再追）
+- Upper bound `status`：`todo`（还没做）/ `done`（已有结论）；`gain` 填上界数字，比如 `最多 +18% 吞吐`
 - Solution `status`：`raw`（刚记下）/ `to-test`（准备验证）/ `tested`（已有结论）/ `dropped`（放弃）
