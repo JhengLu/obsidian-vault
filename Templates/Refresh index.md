@@ -19,6 +19,12 @@ try {
         const s = app.metadataCache.getFileCache(f)?.frontmatter?.status;
         return s ? ` · ${s}` : "";
       };
+      // 只有顶层问题用 [[ ]] 链接（会在关系图谱里连到入口页）；
+      // 更深的层级用 obsidian:// 链接：能点开，但不产生图谱连线，层级连线由各笔记的 parent 提供
+      const vault = encodeURIComponent(app.vault.getName());
+      const link = (f, depth) => depth === 0
+        ? `[[${f.basename}]]`
+        : `[${f.basename}](obsidian://open?vault=${vault}&file=${encodeURIComponent(f.path.replace(/\.md$/, ""))})`;
       const walk = (folder, depth, skip) => {
         const out = [];
         const kids = [...folder.children].sort((a, b) => a.name.localeCompare(b.name));
@@ -29,10 +35,10 @@ try {
             // Solutions 文件夹不单独占一层
             if (c.name === "Solutions") { out.push(...walk(c, depth, null)); continue; }
             const note = c.children.find(x => isMd(x) && x.basename === c.name);
-            out.push(note ? `${pad}- [[${note.basename}]]${status(note)}` : `${pad}- ${c.name}`);
+            out.push(note ? `${pad}- ${link(note, depth)}${status(note)}` : `${pad}- ${c.name}`);
             out.push(...walk(c, depth + 1, note));
           } else if (isMd(c)) {
-            out.push(`${pad}- [[${c.basename}]]${status(c)}`);
+            out.push(`${pad}- ${link(c, depth)}${status(c)}`);
           }
         }
         return out;

@@ -12,13 +12,13 @@ type: project
 
 <!-- tree:start -->
 - [[P - MPS 并发 fault 会牵连邻居]] · open
-  - [[S - Dummy page]] · raw
-  - [[S - djeiw]] · raw
-  - [[S - 乐观运行加隔离重跑]] · tested
-  - [[S - 分层隔离调度]] · raw
-    - [[P - MPS 与 MIG 切换开销]] · open
-  - [[S - 未命名]] · raw
-  - [[S - 静态 SM 分区]] · to-test
+  - [S - Dummy page](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FSolutions%2FS%20-%20Dummy%20page) · raw
+  - [S - djeiw](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FSolutions%2FS%20-%20djeiw) · raw
+  - [S - 乐观运行加隔离重跑](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FSolutions%2FS%20-%20%E4%B9%90%E8%A7%82%E8%BF%90%E8%A1%8C%E5%8A%A0%E9%9A%94%E7%A6%BB%E9%87%8D%E8%B7%91) · tested
+  - [S - 分层隔离调度](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FSolutions%2FS%20-%20%E5%88%86%E5%B1%82%E9%9A%94%E7%A6%BB%E8%B0%83%E5%BA%A6%2FS%20-%20%E5%88%86%E5%B1%82%E9%9A%94%E7%A6%BB%E8%B0%83%E5%BA%A6) · raw
+    - [P - MPS 与 MIG 切换开销](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FSolutions%2FS%20-%20%E5%88%86%E5%B1%82%E9%9A%94%E7%A6%BB%E8%B0%83%E5%BA%A6%2FP%20-%20MPS%20%E4%B8%8E%20MIG%20%E5%88%87%E6%8D%A2%E5%BC%80%E9%94%80) · open
+  - [S - 未命名](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FSolutions%2FS%20-%20%E6%9C%AA%E5%91%BD%E5%90%8D) · raw
+  - [S - 静态 SM 分区](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FSolutions%2FS%20-%20%E9%9D%99%E6%80%81%20SM%20%E5%88%86%E5%8C%BA) · to-test
 <!-- tree:end -->
 
 ## Problems 和 Solutions

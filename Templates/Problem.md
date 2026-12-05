@@ -25,7 +25,7 @@ if (hereName.startsWith("S - ")) {
 }
 
 // 新建后刷新项目入口页里的结构树
-await tp.file.include("[[Refresh index]]");
+await tp.file.include(tp.file.find_tfile("Refresh index"));
 -%>
 ---
 type: problem

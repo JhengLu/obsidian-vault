@@ -1,7 +1,7 @@
 ---
 type: solution
 status: raw
-parent:
+parent: "[[P - MPS 并发 fault 会牵连邻居]]"
 created: 2026-12-05
 ---
 <!-- 笔记名以 "S - " 开头，放在所属问题的 Solutions 文件夹里。引出新问题时，建一个与本笔记同名的文件夹，把本笔记和新问题都放进去 -->
