@@ -11,15 +11,18 @@ threat model; what types of contention are you worrying about and not worrying a
 
 simple solution: put them on different streams
 
-thread model 1:
+## thread model 1:
 
 single tenant on a single GPU; nothing else at all; power cycling is needed
 
-one level more relaxed, power cycling is not needed; drivers and cuda at the runtime are stateless;
+### one level more relaxed, 
+power cycling is not needed; drivers and cuda at the runtime are stateless;
 
-one level beyond, I can have things in memory, but no other things running;
+### one level beyond, 
+I can have things in memory, but no other things running;
 
-parent level: combine the estimation testing with the current testing, assumption is the approximation is correct;
+### parent level: 
+combine the estimation testing with the current testing, assumption is the approximation is correct;
 
 one approximation is MIG apporximation, I run things, the performance would scale
 
