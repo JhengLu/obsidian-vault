@@ -1,6 +1,6 @@
 {
-  "collapse-filter": true,
-  "search": "path:\"Meeting note\"  ",
+  "collapse-filter": false,
+  "search": "",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": true,
