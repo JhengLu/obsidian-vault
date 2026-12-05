@@ -3,6 +3,8 @@ type: project
 ---
 # KernelMux
 
+- 问题和方案：[[KernelMux/Problems/Problems|Problems]]
+- 评测：[[KernelMux/Eval/Eval|Eval]]
 - 会议记录：[[Meeting note 索引]]
 - Linear：[打开 workspace](linear://jiahenglu)
 
@@ -11,12 +13,12 @@ type: project
 新建问题或方案时自动刷新；移动、改名、删除之后，在项目内任意笔记上按 `Option + E` 运行 Refresh index 手动刷新。
 
 <!-- tree:start -->
-- [[P - MPS 并发 fault 会牵连邻居]] · open
+- [P - MPS 并发 fault 会牵连邻居](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85) · open
   - [S - 乐观运行加隔离重跑](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FSolutions%2FS%20-%20%E4%B9%90%E8%A7%82%E8%BF%90%E8%A1%8C%E5%8A%A0%E9%9A%94%E7%A6%BB%E9%87%8D%E8%B7%91) · tested
   - [S - 分层隔离调度](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FSolutions%2FS%20-%20%E5%88%86%E5%B1%82%E9%9A%94%E7%A6%BB%E8%B0%83%E5%BA%A6%2FS%20-%20%E5%88%86%E5%B1%82%E9%9A%94%E7%A6%BB%E8%B0%83%E5%BA%A6) · raw
     - [P - MPS 与 MIG 切换开销](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FSolutions%2FS%20-%20%E5%88%86%E5%B1%82%E9%9A%94%E7%A6%BB%E8%B0%83%E5%BA%A6%2FP%20-%20MPS%20%E4%B8%8E%20MIG%20%E5%88%87%E6%8D%A2%E5%BC%80%E9%94%80%2FP%20-%20MPS%20%E4%B8%8E%20MIG%20%E5%88%87%E6%8D%A2%E5%BC%80%E9%94%80) · open
   - [S - 静态 SM 分区](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20MPS%20%E5%B9%B6%E5%8F%91%20fault%20%E4%BC%9A%E7%89%B5%E8%BF%9E%E9%82%BB%E5%B1%85%2FSolutions%2FS%20-%20%E9%9D%99%E6%80%81%20SM%20%E5%88%86%E5%8C%BA) · to-test
-- [[P - Time check时间长不好share]] · open
+- [P - Time check时间长不好share](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20Time%20check%E6%97%B6%E9%97%B4%E9%95%BF%E4%B8%8D%E5%A5%BDshare%2FP%20-%20Time%20check%E6%97%B6%E9%97%B4%E9%95%BF%E4%B8%8D%E5%A5%BDshare) · open
   - [S - test](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20Time%20check%E6%97%B6%E9%97%B4%E9%95%BF%E4%B8%8D%E5%A5%BDshare%2FSolutions%2FS%20-%20test%2FS%20-%20test) · raw
     - [P - test](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20Time%20check%E6%97%B6%E9%97%B4%E9%95%BF%E4%B8%8D%E5%A5%BDshare%2FSolutions%2FS%20-%20test%2FP%20-%20test%2FP%20-%20test) · open
   - [S - 未命名](obsidian://open?vault=Obsidian%20Vault&file=KernelMux%2FProblems%2FP%20-%20Time%20check%E6%97%B6%E9%97%B4%E9%95%BF%E4%B8%8D%E5%A5%BDshare%2FSolutions%2FS%20-%20%E6%9C%AA%E5%91%BD%E5%90%8D%2FS%20-%20%E6%9C%AA%E5%91%BD%E5%90%8D) · raw
@@ -31,6 +33,7 @@ filters:
   and:
     - file.inFolder("KernelMux/Problems")
     - file.ext == "md"
+    - note.type != "index"
 views:
   - type: table
     name: 全部

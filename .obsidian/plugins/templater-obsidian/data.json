@@ -16,7 +16,7 @@
       "template": "Templates/Solution.md"
     },
     {
-      "regex": "(^|/)Problems/[^/]+\\.md$",
+      "regex": "(^|/)Problems/(?!Problems\\.md$)[^/]+\\.md$",
       "template": "Templates/Problem.md"
     },
     {
