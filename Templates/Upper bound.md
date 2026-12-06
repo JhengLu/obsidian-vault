@@ -9,23 +9,44 @@ const isP = hereName.startsWith("P - ");
 const asProblem = isP && (cur === hereName || !app.vault.getAbstractFileByPath(`${folder.path}/${hereName}.md`));
 let parent = "";
 
+let done = asProblem;   // true 表示内容已由别的模板生成，下面的 U 正文不再输出
+const fresh = /^(未命名|Untitled)/.test(cur);
+
 if (asProblem) {
   tR += await tp.file.include(tp.file.find_tfile("Problem"));
 } else {
-  let title = cur;
-  if (/^(未命名|Untitled)/.test(title)) {
-    title = (await tp.system.prompt("Upper bound 分析的名字（不用写 U - ）", hereName.replace(/^P - /, ""))) || title;
+  // 新建时先问类型：upper bound 分析，还是这个问题的方案
+  let kind = "u";
+  if (fresh && isP) {
+    kind = (await tp.system.suggester(
+      ["Upper bound 分析（U）", "方案（Solution）"], ["u", "s"], false, "新建的是什么？")) || "u";
   }
-  title = title.replace(/[\\/:]/g, "-").trim();
-  if (!title.startsWith("U - ")) title = "U - " + title;
-  if (title !== cur) await tp.file.rename(title);
-  if (isP) parent = `"[[${hereName}]]"`;
+  if (kind === "s") {
+    let name = (await tp.system.prompt("方案名（不用写 S - ）")) || "未命名方案";
+    name = name.replace(/[\\/:]/g, "-").trim();
+    if (!name.startsWith("S - ")) name = "S - " + name;
+    const dir = `${folder.path}/Solutions`;
+    if (!app.vault.getAbstractFileByPath(dir)) await app.vault.createFolder(dir);
+    await tp.file.move(`${dir}/${name}`);
+    // 内容、parent 和结构树刷新都交给 Solution 模板
+    tR += await tp.file.include(tp.file.find_tfile("Solution"));
+    done = true;
+  } else {
+    let title = cur;
+    if (fresh) {
+      title = (await tp.system.prompt("Upper bound 分析的名字（不用写 U - ）", hereName.replace(/^P - /, ""))) || title;
+    }
+    title = title.replace(/[\\/:]/g, "-").trim();
+    if (!title.startsWith("U - ")) title = "U - " + title;
+    if (title !== cur) await tp.file.rename(title);
+    if (isP) parent = `"[[${hereName}]]"`;
 
-  // 新建后刷新项目入口页里的结构树
-  await tp.file.include(tp.file.find_tfile("Refresh index"));
+    // 新建后刷新项目入口页里的结构树
+    await tp.file.include(tp.file.find_tfile("Refresh index"));
+  }
 }
 -%>
-<%* if (!asProblem) { -%>
+<%* if (!done) { -%>
 ---
 type: upper-bound
 status: todo
