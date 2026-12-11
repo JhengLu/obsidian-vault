@@ -3,3 +3,5 @@
 non-blocking的东西暂时做low-proirity
 
 拔高变成一种template；
+
+对于arvind提出来的问题，不一定要全部接受，如果感觉不是很合理的地方，可以选择踢回给他，然后告诉他我想了哪些solution，可以有哪些解决方案；比如说变成general的时候，我只能去猜下一个tool call会是什么，做些rollout和trainer之间的调度
