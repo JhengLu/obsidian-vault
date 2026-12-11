@@ -1,0 +1,2 @@
+Hi Aditya,
+I hope this email finds you well! I am a student researcher at SRG with Juncheng Gu since this May, working for the system optimization of the RL for GPU kernel. Juncheng is leaving SRG pretty soon, and I have already accepted the extend offer for next semester student researcherof SRG
