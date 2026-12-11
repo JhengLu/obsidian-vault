@@ -8,3 +8,5 @@ Best,
 Jiaheng
 
 
+juncheng快走了，我之前在这个summer做了这个事情，我需要一个新的host，arvind建议我找你聊聊，语气更加客气；
+不要用tell，这个是上对下，chat或者discuss比较好
