@@ -1,8 +1,6 @@
 Hi Aditya,
 
-I hope this email finds you well! I’ve been a student researcher at SRG since May, working with Juncheng Gu on systems optimizations for reinforcement learning for GPU kernel generation. I’ve accepted an offer to extend my appointment through next semester. I’m aiming to wrap up my current project soon, post a preprint on arXiv in January, and submit the paper to SOSP.
-
-With Juncheng leaving SRG soon, Arvind (cc’d) suggested I reach out to ask if you’d be open to hosting me next semester. I’d be happy to tell you more about my current project and open to new research directions I could pursue under your supervision. I’m currently in Seattle and would be glad to meet in person if that’s convenient for you.
+I hope this email finds you well! My name is Jiaheng, and I’ve been a student researcher at SRG since May, hosted by Juncheng Gu on systems optimizations for reinforcement learning for GPU kernel generation. With Juncheng leaving SRG soon, Arvind (cc’d) suggested I reach out to ask if you’d be open to hosting me next semester (I have accepted the offer and going through the CPT process now). I’d be more than happy to discuss more with you about my current project with Juncheng and Arvind, and open to new topics as well. I’m currently in Seattle and would be glad to meet in person if that’s convenient for you, online meeting also works for me :)
 
 Best,  
 Jiaheng
