@@ -1,1 +1,3 @@
 如果是off policy的话，直接用横轴时间，纵轴是accuracy来看
+
+这两篇paper，有没有在什么地方描述了在end2end有效果，需要训练多少步
