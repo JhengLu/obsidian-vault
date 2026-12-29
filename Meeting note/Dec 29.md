@@ -22,8 +22,11 @@ cut it down, put into several categories, and talk about what is gonna happening
 in other way, split into tasks, data loading, dense layer, sparse layer, attn, FFN etc
 tianqi chen / tri dao has some great blogs about performance analysis ( a simple page)
 
+without intutive understanding, nobody gona buy it, it is too easy to do cherry pick;
 
-at the end of the second page of discussion of scaling
+I could also look at what it is doing, what optimizations are doing, and try to quantify them or categorize them; what type of optimizations they are actually doing;
+
+at the end of the second page of discussion of scaling, 
 
 
 
