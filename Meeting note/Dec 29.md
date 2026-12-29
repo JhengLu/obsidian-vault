@@ -28,6 +28,7 @@ I could also look at what it is doing, what optimizations are doing, and try to 
 
 at the end of the second page of discussion of scaling, talk about we only need the relative speedup by only using emprical eval
 
+give a inital setup for different workloads, like different part of the LLM; MIMD 
 
 
 the other is end2end evaluation, run kernelbench and get 2x faster somehting like that; that is pure emprical, how a lot of speedup
