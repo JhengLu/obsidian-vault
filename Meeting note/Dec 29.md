@@ -32,3 +32,8 @@ give a inital setup for different workloads, like different part of the LLM; MIM
 
 
 the other is end2end evaluation, run kernelbench and get 2x faster somehting like that; that is pure emprical, how a lot of speedup
+
+
+please use english to interact with AI
+change the things ICLR people mentioned;
+put both Nvidia and Penn into the fullstackarena paper
