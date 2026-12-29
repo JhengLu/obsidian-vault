@@ -24,9 +24,9 @@ tianqi chen / tri dao has some great blogs about performance analysis ( a simple
 
 without intutive understanding, nobody gona buy it, it is too easy to do cherry pick;
 
-I could also look at what it is doing, what optimizations are doing, and try to quantify them or categorize them; what type of optimizations they are actually doing;
+I could also look at what it is doing, what optimizations are doing, and try to quantify them or categorize them; what type of optimizations they are actually doing; for most of the time, for specific optimization, I could do the correct scaling down
 
-at the end of the second page of discussion of scaling, 
+at the end of the second page of discussion of scaling, talk about we only need the relative speedup by only using emprical eval
 
 
 
