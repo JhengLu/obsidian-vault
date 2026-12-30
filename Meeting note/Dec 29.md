@@ -5,8 +5,8 @@ put both Nvidia and Penn to both paper
 Apply internship for Nvidia,
 把CV给Vincent，let Vincent import the CV first for me to apply
 
-lossy paramater update
 
+- [x] lossy paramater update
 only A and D be useful; do not need mathematically, an intutive argument first;
 the entire project has two pieces;
 
